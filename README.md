@@ -11,12 +11,10 @@
 <img src="assets/projects/inception_of_things.svg" alt="inception-of-things project logo" style="width: 79%;"><img src="assets/grade/100.svg" alt="grade" style="width: 19.75%;"></a>
 
 <a href="https://github.com/aceyzz/ft_nmap">
-<img src="assets/projects/ft_nmap.svg" alt="ft_nmap project logo" style="width: 79%;">
-<img src="assets/grade/100.svg" alt="grade" style="width: 19.75%;"></a>
+<img src="assets/projects/ft_nmap.svg" alt="ft_nmap project logo" style="width: 79%;"><img src="assets/grade/100.svg" alt="grade" style="width: 19.75%;"></a>
 
 <a href="https://github.com/aceyzz/BADASS">
-<img src="assets/projects/badass.svg" alt="BADASS project logo" style="width: 79%;">
-<img src="assets/grade/100.svg" alt="grade" style="width: 19.75%;"></a>
+<img src="assets/projects/badass.svg" alt="BADASS project logo" style="width: 79%;"><img src="assets/grade/100.svg" alt="grade" style="width: 19.75%;"></a>
 
 ---
 
