@@ -166,39 +166,34 @@
 
 ## Roadmap RNCP
 
-<img src="assets/roadmap/rncp7.svg" alt="RNCP7 Banner" style="width: 100%">
-<a href="https://meta.intra.42.fr/articles/rncp-7-certificate">
-<img src="assets/btn/42.svg" alt="Documentation 42 RNCP 7" height="56"></a>
-<a href="https://www.francecompetences.fr/recherche/rncp/39774/">
-<img src="assets/btn/france-competences.svg" alt="Fiche France Compétences RNCP 7" height="56">
-</a>
+<img src="assets/roadmap/rncp7.svg" alt="RNCP7 Banner" width="100%">
+
+<p align="center">
+<a href="https://meta.intra.42.fr/articles/rncp-7-certificate"><img src="assets/btn/42.svg" alt="Documentation 42 RNCP 7" height="56"></a>
+<a href="https://www.francecompetences.fr/recherche/rncp/39774/"><img src="assets/btn/france-competences.svg" alt="Fiche France Compétences RNCP 7" height="56"></a>
+</p>
 
 ---
 
 <br>
 
-<img src="assets/roadmap/rncp6-1.svg" alt="RNCP6 Banner" style="width: 100%">
+<img src="assets/roadmap/rncp6-1.svg" alt="RNCP6 Banner" width="100%">
 
-<a href="https://meta.intra.42.fr/articles/rncp-6-certificate">
-<img src="assets/btn/42.svg" alt="Documentation 42 RNCP 6" height="56">
-</a>
-<a href="https://www.francecompetences.fr/recherche/rncp/39783/">
-<img src="assets/btn/france-competences.svg" alt="Fiche France Compétences RNCP 6" height="56">
-</a>
+<p align="center">
+<a href="https://meta.intra.42.fr/articles/rncp-6-certificate"><img src="assets/btn/42.svg" alt="Documentation 42 RNCP 6" height="56"></a>
+<a href="https://www.francecompetences.fr/recherche/rncp/39783/"><img src="assets/btn/france-competences.svg" alt="Fiche France Compétences RNCP 6" height="56"></a>
+</p>
 
 ---
 
 <br>
 
-<img src="assets/roadmap/rncp6-2.svg" alt="RNCP6 Banner" style="width: 100%">
+<img src="assets/roadmap/rncp6-2.svg" alt="RNCP6 Banner" width="100%">
 
-<a href="https://meta.intra.42.fr/articles/rncp-6-certificate">
-<img src="assets/btn/42.svg" alt="Documentation 42 RNCP 6" height="56">
-</a>
-<a href="https://www.francecompetences.fr/recherche/rncp/39783/">
-<img src="assets/btn/france-competences.svg" alt="Fiche France Compétences RNCP 6" height="56">
-</a>
-
+<p align="center">
+<a href="https://meta.intra.42.fr/articles/rncp-6-certificate"><img src="assets/btn/42.svg" alt="Documentation 42 RNCP 6" height="56"></a>
+<a href="https://www.francecompetences.fr/recherche/rncp/39783/"><img src="assets/btn/france-competences.svg" alt="Fiche France Compétences RNCP 6" height="56"></a>
+</p>
 
 <br>
 <br>
