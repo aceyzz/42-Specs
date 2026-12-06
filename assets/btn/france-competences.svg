@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="56" viewBox="0 0 260 56" role="img"
+	aria-labelledby="t">
+	<title id="t">Documentation France Compétences</title>
+
+	<defs>
+		<style>
+      .tag   { font: 600 8px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 2px; fill: #59637a; }
+      .label { font: 700 13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.5px; }
+    	</style>
+
+		<linearGradient id="gradText" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="#dbe7ff" />
+			<stop offset="1" stop-color="#c9b6ff" />
+		</linearGradient>
+		<linearGradient id="gradAccent" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0" stop-color="#a06bff" />
+			<stop offset="1" stop-color="#7c5cff" />
+		</linearGradient>
+		<linearGradient id="gradBg" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="#161e2c" />
+			<stop offset="1" stop-color="#150f24" />
+		</linearGradient>
+	</defs>
+
+	<rect width="260" height="56" rx="12" fill="url(#gradBg)" />
+	<rect x="0.5" y="0.5" width="259" height="55" rx="11.5" fill="none" stroke="#ffffff" stroke-opacity="0.10" />
+
+	<rect x="16" y="14" width="3" height="28" rx="1.5" fill="url(#gradAccent)" />
+
+	<g id="content" text-anchor="start">
+		<text class="tag" x="30" y="23">FICHE OFFICIELLE</text>
+		<text class="label" x="30" y="40" fill="url(#gradText)">FRANCE COMPÉTENCES</text>
+	</g>
+
+	<path d="M228 34 L238 24 M231 24 H238 V31" fill="none" stroke="#a06bff" stroke-width="1.6"
+		stroke-linecap="round" stroke-linejoin="round" />
+</svg>
